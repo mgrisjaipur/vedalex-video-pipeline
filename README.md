@@ -7,7 +7,7 @@ in the style of Krishna Herbal & Ayurveda Shorts, and puts them on Drive for pos
 products/products.csv        product list (from Drive sheet Product_Description, tab Description_Data) + last_video date
 scripts/plan_credits.py      how many videos a credit budget covers, and which products go first
 prompts/templates.md         shot plan, prompt templates, Hindi VO and caption pattern, compliance rules
-prompts/syrup-shot-approved.md  approved real-bottle shot (same people/place, 8 cm bottle), 3 steps
+prompts/syrup-shot-approved.md  old hand-held bottle shot (superseded 2026-12-10)
 docs/higgsfield.md           browser-driven Higgsfield steps (Kling 3.0, Nano Banana Pro, TTS) and costs
 browser-js/                  page scripts used in Chrome on Higgsfield (paste prompt, frames, downloads)
 edit/make_short.py           ffmpeg/Pillow editor: clips + captions + VO + real product PNG end card -> 720x1280 MP4
@@ -28,7 +28,7 @@ docs/posting.md              titles, descriptions and hashtags per platform
 7. After Preety approves, post with `docs/posting.md`.
 
 ## Rules
-- Any clip showing the product must show the **real** Vedalex pack exactly; no AI-redrawn bottles.
+- The product is never in a model's hand. It appears only in its own product-only clip and the end card, and must be the **real** Vedalex pack exactly; no AI-redrawn bottles.
 - No cure claims anywhere (DMR Act / AYUSH ad rules): use "helps" / "supports".
 - Stay within the credit budget Preety sets for the day.
 

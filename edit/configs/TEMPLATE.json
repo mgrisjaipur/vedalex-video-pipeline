@@ -1,16 +1,44 @@
 {
   "name": "productslug",
-  "clips": ["../../../downloads/vedalex_productslug_s1.mp4", "../../../downloads/vedalex_productslug_s2.mp4",
-            "../../../downloads/vedalex_productslug_s3.mp4", "../../../downloads/vedalex_productslug_s4.mp4"],
+  "clips": [
+    "../../../downloads/vedalex_productslug_s1.mp4",
+    "../../../downloads/vedalex_productslug_s2.mp4",
+    "../../../downloads/vedalex_productslug_s3.mp4",
+    "../../../downloads/productslug.png"
+  ],
   "vo": "../../../downloads/vedalex_productslug_vo.mp3",
   "product_png": "../../../downloads/productslug.png",
-  "captions": ["Hook question?", "Problem • Problem • Problem", "Herb • Herb • Herb", "Benefit line"],
+  "captions": [
+    "Hook question?",
+    "Herb \u2022 Herb \u2022 Herb \u2022 Herb",
+    "Benefit line",
+    ""
+  ],
   "title": "Product Name",
   "subtitle": "Ayurvedic ... support",
-  "bg_top": [250, 240, 220],
-  "bg_bottom": [196, 150, 90],
-  "trims": [5.0, 3.6, 3.6, 10.0],
-  "stretches": [1.1, 1.1, 1.1, 1.0],
+  "bg_top": [
+    250,
+    240,
+    220
+  ],
+  "bg_bottom": [
+    196,
+    150,
+    90
+  ],
+  "trims": [
+    5.0,
+    4.0,
+    4.0,
+    5.0
+  ],
+  "stretches": [
+    1.1,
+    1.0,
+    1.0,
+    1.0
+  ],
   "crf": 19,
-  "out": "../../../out/Vedalex_ProductName_Short.mp4"
+  "out": "../../../out/Vedalex_ProductName_Short.mp4",
+  "_note": "clips[3] may be the product PNG (free no-AI animation) or the Kling product-only clip (.mp4)"
 }

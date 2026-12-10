@@ -8,28 +8,39 @@ Never "cures", "guaranteed", "100%", disease-cure promises, or before/after clai
 "Ayurvedic proprietary medicine. Read the label before use."
 
 ## Shot plan (4 clips + end card = 29.5 s)
+**Format from 2026-12-10 (Preety):** the product is never in a model's hand. The person takes the dose with no
+pack in frame, and the product gets its own product-only animated clip. Hand-held product shots looked unrealistic
+and AI changed the bottle.
+
 | # | Length | Shot | Product visible? |
 |---|---|---|---|
-| s1 | 5 s | Hook: Indian person at home showing the problem (e.g. coughing at night, tired at work) | No |
-| s2 | ~4 s | Problem close-up / daily-life trigger | No |
-| s3 | ~4 s | Key herbs on a wooden table, warm light, slow push-in | No |
-| s4 | 10 s | Same person + family member with the **real** pack, taking a dose (approved method) | Yes, real PNG only |
-| card | ~6 s | Real product PNG end card (made by `edit/make_short.py`) | Yes |
+| s1 | 5 s | Hook: Indian person at home showing the problem (coughing at night, tired at work...) | No |
+| s2 | ~4 s | Key herbs on a wooden table, warm light, slow push-in | No |
+| s3 | ~4 s | Same person (start frame = last frame of s1) taking the dose: spoon of syrup / tablets with water / churan in warm water. **No bottle, box or jar in frame**; feeling better at the end | No |
+| s4 | 5 s | **Product only**, animated: the real pack, nobody holding it | Yes, real pack only |
+| card | ~6-7 s | Real product PNG end card (made by `edit/make_short.py`) | Yes |
 
 ### s1 template (Kling 3.0, 5 s, 9:16)
 `Realistic vertical video, Indian <age/gender> at <home location>, <problem action>, natural window light, handheld documentary feel, soft focus background, no text, no logos, no product.`
 
 ### s2 template
-`Close-up of <body part / situation showing the problem>, same <person> as before, same room, natural light, slow camera, no text.`
+`Top-down slow push-in on fresh <herb 1>, <herb 2>, <herb 3>, <herb 4> on a rustic wooden table with a brass bowl, warm morning light, Ayurvedic, cinematic, no text, no bottle, no packaging.`
 
-### s3 template
-`Top-down slow push-in on fresh <herb 1>, <herb 2>, <herb 3>, <herb 4> on a rustic wooden table with a brass bowl, warm morning light, Ayurvedic, cinematic, no text, no bottle.`
+### s3 template (Kling 3.0 i2v, start frame = last frame of s1)
+`Same person, same room, same clothes and light, one continuous take. <He/She> takes <one spoon of syrup / two tablets with a glass of water / a spoon of churan in warm water>, then relaxes and smiles slightly. The medicine container is not visible anywhere in the frame. No bottle, no box, no jar, no label, no text. Calm, slow, photorealistic.`
 
-### s4 template
-See `syrup-shot-approved.md` (Steps 1-3). Swap the dose action for tablets / churan / powder / Mahakashaya.
+### s4 product-only clip: two options
+**A. Kling i2v from the real product frame (7.5 credits).**
+Make the start frame with `python3 -I edit/make_short.py --frame <product.png> frame.jpg` (real PNG on a soft gradient),
+set it as **both** Start and End frame in Kling 3.0 (5 s), prompt:
+`Product showcase. The bottle stays completely still and unchanged, exact same label, shape, colours and size. Only the camera moves: very slow push-in. Soft golden light sweep passes across, a few <herb> leaves drift gently in the background, light bokeh. No hands, no people, no text added, no extra bottles.`
+Reject the clip if the label text, logo or shape changes at all; regenerate once, then fall back to B.
+
+**B. No-AI animation (0 credits).** Put the product PNG path in the config's `clips` list as the 4th clip
+(with an empty caption `""`): `make_short.py` builds a slow push-in of the exact PNG. The pack is always 100% accurate.
 
 ### Voiceover (Hindi, ~50 words, ElevenLabs v4)
 `<Hook question>? <Problem in one line>. Vedalex <Product> mein hai <herb 1>, <herb 2> aur <herb 3>, jo <benefit> mein madad karte hain. <Dose or usage line>. Vedalex <Product>: Ayurveda ka bharosa. Aaj hi order karein Flipkart aur Amazon par.`
 
 ### Captions (one per clip, short Hinglish)
-1. Hook question  2. `Problem • Problem • Problem`  3. `Herb • Herb • Herb • Herb`  4. Benefit / audience line
+1. Hook question  2. `Herb • Herb • Herb • Herb`  3. Benefit / audience line  4. `""` (empty, keeps the pack clear) or the product name

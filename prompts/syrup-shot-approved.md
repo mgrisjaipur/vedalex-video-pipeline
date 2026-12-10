@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-10:** Preety dropped hand-held product shots (unrealistic, bottle glitches). Use the product-only clip in `templates.md` (s3 + s4). Kept for reference.
+
 # Syrup-shot prompt pattern (approved by Preety, Mind Power 2026-12-10)
 Step 1 (Nano Banana Pro, inputs: last frame of clip 1 + real product photo):
 Edit the first image only, as the very next moment of the same scene: same <person> at the same <place>, same clothes, room, lighting and camera framing. <Helper or person> holds the real product from the second image (Vedalex <Product>) in one hand and a small steel spoon in the other. The bottle is a small bottle, only about 8 cm tall, held naturally, label facing the camera, matching the light. Only one bottle. Do not change anything else. Photorealistic, natural, not CGI, no extra text.
