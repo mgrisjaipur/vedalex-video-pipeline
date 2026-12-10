@@ -16,7 +16,7 @@ Her laptop can be off.
 
 ## What Preety needs to provide
 1. **Connect Higgsfield to Claude:** claude.ai > Settings > Connectors > Add custom connector, URL `https://mcp.higgsfield.ai/mcp`, then sign in to Higgsfield. (Needs an active paid plan; MCP generations use plan credits.) New threads pick it up.
-2. **Allow the Higgsfield file host** `d8j0ntlcm91z4.cloudfront.net` in the project's cloud environment (Project settings > Cloud environment > Network access > Allowed domains), or approve Claude's request to add it.
+2. ~~Allow the Higgsfield hosts~~ Done 2026-12-10: `d8j0ntlcm91z4.cloudfront.net`, `cdn.higgsfield.ai`, `mcp.higgsfield.ai` are allowed in the Default cloud environment.
 3. **Create the empty GitHub repo** `vedalex-video-pipeline` (private) so the code can be pushed.
 4. **Website URL** for end cards and captions.
 5. **Posting automatically (optional):**
