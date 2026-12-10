@@ -4,7 +4,7 @@ Makes ~30 s product Shorts/Reels for Vedalex Ayurvedic products (syrups, Mahakas
 in the style of Krishna Herbal & Ayurveda Shorts, and puts them on Drive for posting to YouTube, Instagram and Facebook.
 
 ```
-products/products.csv        product list (from Drive sheet Product_Description, tab Description_Data) + last_video date
+products/products.csv        product list (Drive sheet Product_Description); live = Active on Flipkart; last_video date
 scripts/plan_credits.py      how many videos a credit budget covers, and which products go first
 prompts/templates.md         shot plan, prompt templates, Hindi VO and caption pattern, compliance rules
 prompts/syrup-shot-approved.md  old hand-held bottle shot (superseded 2026-12-10)
@@ -30,6 +30,9 @@ docs/posting.md              titles, descriptions and hashtags per platform
 ## Rules
 - The product is never in a model's hand. It appears only in its own product-only clip and the end card, and must be the **real** Vedalex pack exactly; no AI-redrawn bottles.
 - No cure claims anywhere (DMR Act / AYUSH ad rules): use "helps" / "supports".
+- 30 s videos; VO the same length as the video; VO in Hindi, English or Hinglish (rotate).
+- Young models, bright complexion, gym / office / casual wear only.
+- Sold on Flipkart and our website: no Amazon anywhere; website URL on the end card and in every caption.
 - Stay within the credit budget Preety sets for the day.
 
 Paths in `edit/configs/2026-12-09/` are the absolute container paths used for the first batch.

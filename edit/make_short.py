@@ -2,7 +2,8 @@
 
 Usage: python3 -I make_short.py config.json
 config: {name, clips:[paths], vo, product_png, captions:[one per clip], title, subtitle, out,
-         optional: bg_top, bg_bottom, trims, stretches, target (29.5), crf (19), cta}
+         optional: bg_top, bg_bottom, trims, stretches, target (30.0), crf (19), cta, website, lang}
+The voiceover is fitted to the video so both are the same length (VO must be within -8%/+12%).
 A clip may be the product PNG itself: it becomes a no-AI animated product shot (slow push-in).
 `make_short.py --frame product.png frame.jpg` writes the product-only start frame for Kling.
 Relative paths in the config are resolved against the config file's folder.
@@ -90,7 +91,7 @@ def end_card(cfg, path):
     prod = Image.open(cfg["product_png"]).convert("RGBA")
     bb = prod.getchannel("A").getbbox()
     if bb: prod = prod.crop(bb)
-    ph = int(H * S * 0.56)
+    ph = int(H * S * (0.48 if cfg.get("website") else 0.56))  # leave room for the website line
     pw = int(prod.width * ph / prod.height)
     if pw > W * S * 0.8:
         pw = int(W * S * 0.8); ph = int(prod.height * pw / prod.width)
@@ -98,7 +99,7 @@ def end_card(cfg, path):
     shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     cx = W * S // 2
-    py = int(H * S * 0.25)
+    py = int(H * S * (0.22 if cfg.get("website") else 0.25))
     sd.ellipse([cx - pw * 0.45, py + ph - 30 * S, cx + pw * 0.45, py + ph + 30 * S], fill=(0, 0, 0, 110))
     shadow = shadow.filter(ImageFilter.GaussianBlur(18 * S))
     img = Image.alpha_composite(img.convert("RGBA"), shadow)
@@ -118,11 +119,13 @@ def end_card(cfg, path):
     center(cfg["subtitle"], ImageFont.truetype(SEMI, 32 * S), y, (40, 30, 20))
     # Order now pill
     f = ImageFont.truetype(BOLD, 36 * S)
-    txt = cfg.get("cta", "Order Now on Flipkart & Amazon")
+    txt = cfg.get("cta", "Order Now on Flipkart")
     tw = d.textlength(txt, font=f)
     by = y + 62 * S
     d.rounded_rectangle([cx - tw / 2 - 26 * S, by, cx + tw / 2 + 26 * S, by + 64 * S], radius=32 * S, fill=(30, 110, 50))
     d.text((cx - tw / 2, by + 12 * S), txt, font=f, fill=(255, 255, 255))
+    if cfg.get("website"):
+        center(cfg["website"], ImageFont.truetype(BOLD, 30 * S), by + 84 * S, (30, 90, 40))
     center("Ayurvedic proprietary medicine. Read the label before use.", ImageFont.truetype(SEMI, 18 * S), H * S - 50 * S, (60, 45, 30))
     img.convert("RGB").resize((W, H), Image.LANCZOS).save(path, quality=95)
 
@@ -140,7 +143,7 @@ def main():
     os.makedirs(wd, exist_ok=True)
     stretch = cfg.get("stretch", 1.1)
     clip_len = 5.0 * stretch
-    total_target = cfg.get("target", 29.5)
+    total_target = cfg.get("target", 30.0)
     trims = cfg.get("trims", [5.0] * n)
     stretches = cfg.get("stretches", [stretch] * n)
     lens = [round(t * k, 3) for t, k in zip(trims, stretches)]
@@ -182,9 +185,18 @@ def main():
     vlen = dur(silent)
 
     vo = cfg["vo"]
-    alen = dur(vo)
-    tempo = max(1.0, (alen + 0.3) / (vlen - 0.5))
+    # Trim silence at both ends, then stretch/squeeze the VO so it runs from 0.3 s to (end - 0.3 s).
+    vo_trim = os.path.join(wd, "vo_trim.wav")
+    trim_sil = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+    run(["ffmpeg", "-v", "error", "-y", "-i", vo, "-af",
+         f"{trim_sil},areverse,{trim_sil},areverse", vo_trim])
+    alen = dur(vo_trim)
+    tempo = alen / (vlen - 0.6)
+    if not 0.92 <= tempo <= 1.12:
+        sys.exit(f"Voiceover is {alen:.1f}s for a {vlen:.1f}s video (tempo {tempo:.2f}). "
+                 "Rewrite the script to the word counts in prompts/templates.md and regenerate the VO.")
     af = f"adelay=300|300,atempo={tempo:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,apad"
+    vo = vo_trim
     run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", vo, "-filter_complex", f"[1:a]{af}[a]",
          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", f"{vlen:.3f}", "-movflags", "+faststart", cfg["out"]])
