@@ -1,0 +1,20 @@
+{
+ "name": "kofwin",
+ "clips": [
+  "/mnt/user-data/uploads/Downloads/vedalex_kofwin_s1.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_kofwin_s2.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_kofwin_s3.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_kofwin_s4c.mp4"
+ ],
+ "vo": "/mnt/user-data/uploads/Downloads/vedalex_kofwin_vo.mp3",
+ "product_png": "/tmp/vedalex/work/kofwin/product.png",
+ "captions": [
+  "Raat bhar khansi?",
+  "Sookhi ya balgam wali",
+  "Tulsi • Mulethi • Vasa • Anjeer",
+  "Non-drowsy • Poore parivaar ke liye"
+ ],
+ "title": "Kofwin Herbal Syrup",
+ "subtitle": "Honey-based Ayurvedic cough syrup",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-09/Vedalex_Kofwin_Short.mp4"
+}

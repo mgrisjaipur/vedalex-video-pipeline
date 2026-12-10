@@ -1,0 +1,30 @@
+{
+ "name": "hemofit",
+ "clips": [
+  "/mnt/user-data/uploads/Downloads/vedalex_hemofit_s1.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_hemofit_s2.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_hemofit_s3.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_hemofit_s4c.mp4"
+ ],
+ "vo": "/mnt/user-data/uploads/Downloads/vedalex_hemofit_vo.mp3",
+ "product_png": "/tmp/vedalex/work/hemofit/product.png",
+ "captions": [
+  "Hamesha thakaan?",
+  "Low Haemoglobin ka sign?",
+  "Giloy • Shatavari • Manjistha • Papaya",
+  "Din bhar energy"
+ ],
+ "title": "Hemofit Herbal Syrup",
+ "subtitle": "Ayurvedic tonic for healthy blood",
+ "bg_top": [
+  253,
+  236,
+  236
+ ],
+ "bg_bottom": [
+  200,
+  90,
+  90
+ ],
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-09/Vedalex_Hemofit_Short.mp4"
+}

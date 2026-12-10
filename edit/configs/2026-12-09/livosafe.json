@@ -1,0 +1,30 @@
+{
+ "name": "livosafe",
+ "clips": [
+  "/mnt/user-data/uploads/Downloads/vedalex_livosafe_s1.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_livosafe_s2.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_livosafe_s3.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_livosafe_s4c.mp4"
+ ],
+ "vo": "/mnt/user-data/uploads/Downloads/vedalex_livosafe_vo.mp3",
+ "product_png": "/tmp/vedalex/work/livosafe/product.png",
+ "captions": [
+  "Liver chupke se thak raha hai?",
+  "Oily food • Late nights • Stress",
+  "22 Ayurvedic herbs",
+  "Sugar Free option bhi"
+ ],
+ "title": "Livo Safe Herbal Syrup",
+ "subtitle": "Ayurvedic liver care • Sugar Free",
+ "bg_top": [
+  232,
+  244,
+  252
+ ],
+ "bg_bottom": [
+  80,
+  140,
+  190
+ ],
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-09/Vedalex_LivoSafe_Short.mp4"
+}

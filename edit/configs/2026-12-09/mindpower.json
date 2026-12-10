@@ -1,0 +1,42 @@
+{
+ "name": "mindpower",
+ "clips": [
+  "/mnt/user-data/uploads/Downloads/vedalex_mindpower_s1.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_mindpower_s2.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_mindpower_s3.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_mindpower_s4e.mp4"
+ ],
+ "vo": "/mnt/user-data/uploads/Downloads/vedalex_mindpower_vo.mp3",
+ "product_png": "/tmp/vedalex/work/mindpower/product.png",
+ "captions": [
+  "Padha hua yaad nahi?",
+  "Focus • Memory • Stress",
+  "Brahmi • Shankhpushpi • Ashwagandha",
+  "Students & working professionals"
+ ],
+ "title": "Mind Power Herbal Syrup",
+ "subtitle": "Ayurvedic memory & brain tonic",
+ "bg_top": [
+  234,
+  240,
+  252
+ ],
+ "bg_bottom": [
+  70,
+  90,
+  170
+ ],
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-09/Vedalex_MindPower_Short.mp4",
+ "trims": [
+  5.0,
+  3.6,
+  3.6,
+  10.0
+ ],
+ "stretches": [
+  1.1,
+  1.1,
+  1.1,
+  1.0
+ ]
+}

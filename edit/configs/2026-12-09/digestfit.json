@@ -1,0 +1,30 @@
+{
+ "name": "digestfit",
+ "clips": [
+  "/mnt/user-data/uploads/Downloads/vedalex_digestfit_s1.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_digestfit_s2.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_digestfit_s3.mp4",
+  "/mnt/user-data/uploads/Downloads/vedalex_digestfit_s4c.mp4"
+ ],
+ "vo": "/mnt/user-data/uploads/Downloads/vedalex_digestfit_vo.mp3",
+ "product_png": "/tmp/vedalex/work/digestfit/product.png",
+ "captions": [
+  "Khana khaate hi pet phoolna?",
+  "Gas • Acidity • Khatti dakaar",
+  "Ajwain • Jeera • Sonth • Amla",
+  "Har daawat, bina tension"
+ ],
+ "title": "Digest Fit Herbal Syrup",
+ "subtitle": "Ayurvedic syrup for easy digestion",
+ "bg_top": [
+  236,
+  248,
+  240
+ ],
+ "bg_bottom": [
+  110,
+  170,
+  120
+ ],
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-09/Vedalex_DigestFit_Short.mp4"
+}
