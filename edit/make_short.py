@@ -140,6 +140,12 @@ def main():
         cfg[k] = os.path.join(base, cfg[k])  # relative paths are relative to the config file
     cfg["clips"] = [os.path.join(base, c) for c in cfg["clips"]]
     n = len(cfg["clips"])
+    if cfg.get("lang") == "en":  # rule: English VO -> English on-screen captions
+        import re
+        hinglish = re.compile(r"\b(hai|hain|ka|ki|ke|mein|aur|nahi|bhi|karo|karein|kya|ko|se|wala|wali)\b", re.I)
+        bad = [c for c in cfg["captions"] + [cfg.get("subtitle", "")] if re.search("[\u0900-\u097F]", c) or hinglish.search(c)]
+        if bad:
+            sys.exit(f"English VO needs English captions; fix: {bad}")
     wd = os.path.join(WORK, cfg["name"])
     os.makedirs(wd, exist_ok=True)
     stretch = cfg.get("stretch", 1.1)

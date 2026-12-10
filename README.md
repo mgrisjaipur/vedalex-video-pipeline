@@ -15,6 +15,13 @@ edit/configs/                per-video configs (2026-12-09 = first batch)
 fonts/                       Inter (SIL Open Font License)
 docs/drive-upload.md         where and how finished videos go on Drive
 docs/posting.md              titles, descriptions and hashtags per platform
+docs/daily-rules.md          the daily routine: 3 new videos, 4-5 posts, 3-day winner + report
+docs/cloud-run.md            running everything online (no laptop) and what access it needs
+styles/styles.csv            theme styles with weights (winner gets used more)
+captions/variants.md         caption formats C1-C4 and hashtag sets H1-H4 for trials
+tracking/videos.csv          finished video pool; tracking/posts.csv  every post + its stats
+scripts/plan_day.py          prints today's plan (new videos + posting slots)
+scripts/report.py            3-day report; --apply re-weights styles
 ```
 
 ## Daily run

@@ -1,47 +1,81 @@
-code,name,category,amazon,flipkart,live,last_video
-HL113,Fever Go Mahasudarshan Kwath Syrup,Syrup,Active,Active,yes,
-HL116,Hemofit Herbal Syrup,Syrup,Active,Active,yes,2026-12-09
-HL122,Mind Power Herbal Syrup,Syrup,Active,Active,yes,2026-12-09
-HL128,Diabalex Syrup,Syrup,Active,Active,yes,
-HL159,Digest Fit Herbal Syrup,Syrup,Active,Active,yes,2026-12-09
-HL164,Livo Safe Syrup,Syrup,Active,Active,yes,2026-12-09
-HL167,Shallaki Syrup,Syrup,Not Ready to launch,Active,yes,
-HL168,Allegex Syrup,Syrup,Not Ready to launch,Active,yes,
-HL169,Gyno Fit Herbal Syrup,Syrup,Active,Active,yes,
-HL170,Blood Pure Herbal Syrup,Syrup,Active,Active,yes,
-HL174,Kofwin Herbal Syrup,Syrup,Active,Active,yes,2026-12-09
-HL176,Maha Sudarshan Kwath,Syrup,Not Ready to launch,Active,yes,
-HL182,Urisafe Herbal Syrup,Syrup,Active,Active,yes,
-HL183,Livo Safe Herbal Sugar Free Syrup,Syrup,Active,Active,yes,
-HL192,Kid Care Syrup,Syrup,Not Ready to launch,Active,yes,
-HL216,Diabalex Plus Pravahi Kwath,Syrup,,Active,yes,
-HL219,Gomutra Ark Amritam,Syrup,,Active,yes,
-HL195,Lekhaniya Mahakashaya,Mahakashaya,,Active,yes,
-HL196,Mutra Virechaniya Mahakashaya,Mahakashaya,,Active,yes,
-HL197,Hridya Mahakashaya,Mahakashaya,,Active,yes,
-HL198,Shoola Prashamana Mahakashaya,Mahakashaya,,Active,yes,
-HL199,Arshoghna Mahakashaya,Mahakashaya,,Active,yes,
-HL200,Prajasthapan Mahakashaya,Mahakashaya,Not Ready to launch,Active,yes,
-HL220,Swasahara Mahakashaya,Mahakashaya,,Active,yes,
-HL231,Varnya Mahakashaya,Mahakashaya,,In Progress,no,
-HL109,Curcumin Power Tablets,Tablets,Active,Active,yes,
-HL125,Pilo Care Herbal Tablets,Tablets,Not Ready to launch,Active,yes,
-HL129,Diabalex Sugar Fit Tablets,Tablets,Active,Active,yes,
-HL138,Ashwagandha Herbal Tablets,Tablets,Active,Active,yes,
-HL140,Garlic Herbal Tablets,Tablets,Active,Active,yes,
-HL141,Neem Herbal Tablets,Tablets,Active,Active,yes,
-HL142,Giloy Herbal Tablets,Tablets,Active,Active,yes,
-HL143,Triphala Herbal Tablets,Tablets,Active,Active,yes,
-HL145,Gyno Fit Herbal Tablets,Tablets,Active,Active,yes,
-HL152,Hair Care Herbal Tablets,Tablets,Active,Active,yes,
-HL163,Ortho Care Herbal Tablets,Tablets,Active,Active,yes,
-HL165,Livosafe Tablets,Tablets,Active,Active,yes,
-HL224,Super Moringa Tablets,Tablets,Active,QC sent,no,
-HL225,Mukta High BP Care Tablets,Tablets,QC sent,QC sent,no,
-HL227,Heart Care Herbal Tablets,Tablets,Active,QC sent,no,
-HL228,Divya Tablets,Tablets,QC sent,QC sent,no,
-HL235,Sleepex Ayurvedic Tablets,Tablets,Active,Active,yes,
-HL236,Fresh Up Ayurvedic Tablets,Tablets,Active,Active,yes,
-HL110,Digest Fit Herbal Churan,Churan,Active,Active,yes,
-HL184,Chatkara Churan,Churan,Not Ready to launch,Active,yes,
-HL217,Prolex Herbal Protein Powder,Powder,,Not Ready to launch,no,
+code,name,category,amazon,flipkart,live,health,last_video
+HL101,Aloevera Fibrous Juice,Juice,,Active,yes,yes,
+HL105,Tulsi Drops,Drops,,Active,yes,yes,2026-12-10
+HL109,Curcumin Power Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL110,Digest Fit Herbal Churan,Churan,Active,Active,yes,yes,2026-12-10
+HL113,Fever Go Mahasudarshan Kwath Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL116,Hemofit Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-09
+HL122,Mind Power Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-09
+HL123,Ortho Care Oil,Oil,,Active,yes,yes,
+HL125,Pilo Care Herbal Tablets,Tablets,Not Ready to launch,Active,yes,yes,2026-12-10
+HL128,Diabalex Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL129,Diabalex Sugar Fit Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL134,Chyawanprasham,Jam,,Active,yes,yes,
+HL136,Netra Shakti Herbal Eye Drops,Drops,,Active,yes,yes,2026-12-10
+HL138,Ashwagandha Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL140,Garlic Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL141,Neem Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL142,Giloy Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL143,Triphala Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL145,Gyno Fit Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL152,Hair Care Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL159,Digest Fit Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-09
+HL163,Ortho Care Herbal Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL164,Livo Safe Syrup,Syrup,Active,Active,yes,yes,2026-12-09
+HL165,Livosafe Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL167,Shallaki Syrup,Syrup,Not Ready to launch,Active,yes,yes,2026-12-10
+HL168,Allegex Syrup,Syrup,Not Ready to launch,Active,yes,yes,2026-12-10
+HL169,Gyno Fit Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL170,Blood Pure Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL174,Kofwin Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-09
+HL176,Maha Sudarshan Kwath,Syrup,Not Ready to launch,Active,yes,yes,2026-12-10
+HL182,Urisafe Herbal Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL183,Livo Safe Herbal Sugar Free Syrup,Syrup,Active,Active,yes,yes,2026-12-10
+HL184,Chatkara Churan,Churan,Not Ready to launch,Active,yes,yes,2026-12-10
+HL190,Ortho Care Gel,Creme,,Active,yes,yes,
+HL191,Detox Syrup (Sugar Free),Juice,,Active,yes,yes,2026-12-10
+HL192,Kid Care Syrup,Syrup,Not Ready to launch,Active,yes,yes,2026-12-10
+HL195,Lekhaniya Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL196,Mutra Virechaniya Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL197,Hridya Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL198,Shoola Prashamana Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL199,Arshoghna Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL200,Prajasthapan Mahakashaya,Mahakashaya,Not Ready to launch,Active,yes,yes,2026-12-10
+HL216,Diabalex Plus Pravahi Kwath,Syrup,,Active,yes,yes,2026-12-10
+HL217,Prolex Herbal Protein Powder,Powder,,Not Ready to launch,no,yes,
+HL219,Gomutra Ark Amritam,Syrup,,Active,yes,yes,
+HL220,Swasahara Mahakashaya,Mahakashaya,,Active,yes,yes,2026-12-10
+HL224,Super Moringa Tablets,Tablets,Active,QC sent,no,yes,2026-12-10
+HL225,Mukta High BP Care Tablets,Tablets,QC sent,QC sent,no,yes,
+HL227,Heart Care Herbal Tablets,Tablets,Active,QC sent,no,yes,2026-12-10
+HL228,Divya Tablets,Tablets,QC sent,QC sent,no,yes,
+HL231,Varnya Mahakashaya,Mahakashaya,,In Progress,no,yes,
+HL232,Bilva Thailam (Ear Wellness),Oil,,Active,yes,yes,
+HL233,Anu Thailam (Nasal Drops),Drops,,Active,yes,yes,2026-12-10
+HL235,Sleepex Ayurvedic Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL236,Fresh Up Ayurvedic Tablets,Tablets,Active,Active,yes,yes,2026-12-10
+HL242,Parmeha Mihir Thailam,Oil,,Active,yes,yes,
+HL243,Shankhpushpi Thailam,Oil,,Active,yes,yes,
+HL244,Digest Fit Drops,Drops,,Active,yes,yes,2026-12-10
+HL248,Charam Rog Nashak Ointment,Creme,,Active,yes,yes,
+HL281,Tulsi Drops (Glass Bottle),Drops,,Active,yes,yes,2026-12-10
+HL282,Fennel Drops (Glass Bottle),Drops,,Active,yes,yes,2026-12-10
+PC119,Dentolex,Toothpaste,,Active,yes,no,
+PC125,Aloevera Gel,Gel,,Active,yes,no,
+PC131,Fairness Cream,Cream,,Active,yes,no,
+PC134,7 In One Hair Oil,Oil,,Active,yes,no,
+PC148,Brahmi Amla Ayurvedic Hair Oil,Oil,,Active,yes,no,
+PC149,Maha Bhringraj Ayurvedic Hair Oil,Oil,,Active,yes,no,
+PC162,Anti Dandruff Shampoo,Shampoo,,Active,yes,no,
+PC163,Milk Protein Shampoo,Shampoo,,Active,yes,no,
+PC165,Haldi Chandan Face Wash,Facewash,,Active,yes,no,
+PC167,Honey & Almond Nourishing Body Lotion,Creme,,Active,yes,no,
+PC168,Premium Rose Water,Serum,,Active,yes,no,
+PC170,Super Cool Talcum Powder,Powder,,Active,yes,no,
+PC178,Crack Heal Multi Purpose Cream,Creme,,Active,yes,no,
+PC180,Kesh Veda Ayurvedic Shampoo,Shampoo,,Active,yes,no,
+PC183,Veda Bright Charcoal Toothpaste,Toothpaste,,Active,yes,no,
+PC184,Veda Skin Detox Charcoal Facewash,Facewash,,Active,yes,no,
+PC185,Radiant Glow Papaya Facewash,Facewash,,Active,yes,no,
+PC186,Veda Ojas Anti Aging Face Pack,Facepack,,Active,yes,no,
+PC189,Muvon Sanitary Pads,Pads,,Active,yes,no,
