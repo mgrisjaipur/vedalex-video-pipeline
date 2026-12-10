@@ -124,6 +124,7 @@ def end_card(cfg, path):
     by = y + 62 * S
     d.rounded_rectangle([cx - tw / 2 - 26 * S, by, cx + tw / 2 + 26 * S, by + 64 * S], radius=32 * S, fill=(30, 110, 50))
     d.text((cx - tw / 2, by + 12 * S), txt, font=f, fill=(255, 255, 255))
+    cfg.setdefault("website", "risjaipur.in")
     if cfg.get("website"):
         center(cfg["website"], ImageFont.truetype(BOLD, 30 * S), by + 84 * S, (30, 90, 40))
     center("Ayurvedic proprietary medicine. Read the label before use.", ImageFont.truetype(SEMI, 18 * S), H * S - 50 * S, (60, 45, 30))

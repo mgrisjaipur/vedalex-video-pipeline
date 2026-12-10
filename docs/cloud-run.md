@@ -18,7 +18,7 @@ Her laptop can be off.
 1. **Connect Higgsfield to Claude:** claude.ai > Settings > Connectors > Add custom connector, URL `https://mcp.higgsfield.ai/mcp`, then sign in to Higgsfield. (Needs an active paid plan; MCP generations use plan credits.) New threads pick it up.
 2. ~~Allow the Higgsfield hosts~~ Done 2026-12-10: `d8j0ntlcm91z4.cloudfront.net`, `cdn.higgsfield.ai`, `mcp.higgsfield.ai` are allowed in the Default cloud environment.
 3. **Create the empty GitHub repo** `vedalex-video-pipeline` (private) so the code can be pushed.
-4. **Website URL** for end cards and captions.
+4. ~~Website URL~~ Done: https://risjaipur.in/
 5. **Posting automatically (optional):**
    - YouTube: a Google Cloud project with YouTube Data API v3 enabled, an OAuth client, and a refresh token for the channel.
    - Instagram + Facebook: Instagram must be a Business/Creator account linked to the Facebook Page; a Meta app with `instagram_content_publish` and `pages_manage_posts`, and a long-lived Page access token.

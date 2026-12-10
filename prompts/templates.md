@@ -11,7 +11,7 @@ Write our own scripts; never copy theirs. Old videos stay as they are; these rul
 - **Models:** mostly young adults (20-30), bright fair complexion, well groomed, dressed only in **gym wear, office wear
   or smart casual**. No traditional/ethnic costume, no elderly unless the product needs it.
 - **Where to buy:** Flipkart and our website only. **No Amazon** name or icon anywhere. End card shows
-  "Order Now on Flipkart" + the website URL (`"website"` in the config); post captions carry the website link.
+  "Order Now on Flipkart" + the website URL `risjaipur.in` (`"website"` in the config, default); post captions carry the website link.
 
 **Compliance:** no cure claims (Drugs & Magic Remedies Act / AYUSH ad rules). Use "helps", "supports", "Ayurvedic care for".
 Never "cures", "guaranteed", "100%", disease-cure promises, or before/after claims. End card already says
