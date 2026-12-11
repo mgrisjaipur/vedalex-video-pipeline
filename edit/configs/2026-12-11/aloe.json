@@ -1,0 +1,43 @@
+{
+ "clips": [
+  "/tmp/d11/dl/aloe_c1.mp4",
+  "/tmp/d11/dl/aloe_c2.mp4",
+  "/tmp/d11/png/aloe.png"
+ ],
+ "vo": "/tmp/d11/dl/aloe_vo.mp3",
+ "product_png": "/tmp/d11/png/aloe.png",
+ "captions": [
+  "Bloated by noon?",
+  "Aloe Vera • Blueberry • Vitamin C & E",
+  ""
+ ],
+ "title": "Blue Aloevera Fibrous Juice",
+ "subtitle": "Aloe vera & blueberry wellness drink",
+ "bg_top": [
+  236,
+  243,
+  252
+ ],
+ "bg_bottom": [
+  128,
+  166,
+  222
+ ],
+ "trims": [
+  5,
+  5,
+  7
+ ],
+ "stretches": [
+  1.2,
+  1.2,
+  1.1
+ ],
+ "lang": "en",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-11/Vedalex_AloeveraFibrousJuice_POV_PaperCutout.mp4",
+ "name": "d11_aloe",
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart"
+}

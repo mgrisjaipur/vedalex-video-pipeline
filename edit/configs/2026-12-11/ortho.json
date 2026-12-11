@@ -1,0 +1,43 @@
+{
+ "clips": [
+  "/tmp/d11/dl/ortho_c1.mp4",
+  "/tmp/d11/dl/ortho_c2.mp4",
+  "/tmp/d11/png/orthooil.png"
+ ],
+ "vo": "/tmp/d11/dl/ortho_vo.mp3",
+ "product_png": "/tmp/d11/png/orthooil.png",
+ "captions": [
+  "Knee pain on the stairs?",
+  "Warm Ayurvedic massage, morning & night",
+  ""
+ ],
+ "title": "Ortho Care Oil",
+ "subtitle": "Ayurvedic massage oil for joints",
+ "bg_top": [
+  252,
+  238,
+  222
+ ],
+ "bg_bottom": [
+  214,
+  130,
+  96
+ ],
+ "trims": [
+  5,
+  5,
+  7
+ ],
+ "stretches": [
+  1.2,
+  1.2,
+  1.1
+ ],
+ "lang": "hinglish",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-11/Vedalex_OrthoCareOil_Claymation.mp4",
+ "name": "d11_ortho",
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart"
+}
