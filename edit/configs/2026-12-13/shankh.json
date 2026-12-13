@@ -1,0 +1,43 @@
+{
+ "trims": [
+  8,
+  8,
+  6
+ ],
+ "stretches": [
+  1,
+  1,
+  1
+ ],
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart",
+ "clips": [
+  "/tmp/d13/dl/sha_a.jpg",
+  "/tmp/d13/dl/sha_b.jpg",
+  "/tmp/d13/png/shankh.png"
+ ],
+ "vo": "/tmp/d13/dl/sha_vo.mp3",
+ "product_png": "/tmp/d13/png/shankh.png",
+ "captions": [
+  "Mom, my head feels heavy...",
+  "A calming head massage",
+  "For a calm mind & better sleep"
+ ],
+ "title": "Shankhpushpi Thailam",
+ "subtitle": "Ayurvedic head massage oil",
+ "bg_top": [
+  236,
+  250,
+  238
+ ],
+ "bg_bottom": [
+  30,
+  120,
+  60
+ ],
+ "lang": "hi",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-13/Vedalex_ShankhpushpiThailam_MaaBetaDialogue_3DCartoon.mp4",
+ "name": "d13_shankh"
+}

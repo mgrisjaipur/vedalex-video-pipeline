@@ -1,0 +1,43 @@
+{
+ "trims": [
+  8,
+  8,
+  6
+ ],
+ "stretches": [
+  1,
+  1,
+  1
+ ],
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart",
+ "clips": [
+  "/tmp/d13/dl/den_a.jpg",
+  "/tmp/d13/dl/den_b.jpg",
+  "/tmp/d13/png/dentolex.png"
+ ],
+ "vo": "/tmp/d13/dl/den_vo.mp3",
+ "product_png": "/tmp/d13/png/dentolex.png",
+ "captions": [
+  "Myth: brush hard for white teeth",
+  "Fact: brush gently, twice a day",
+  "Healthy gums, fresh breath"
+ ],
+ "title": "Dentolex Herbal Toothpaste",
+ "subtitle": "Healthy gums, strong teeth, fresh breath",
+ "bg_top": [
+  238,
+  250,
+  240
+ ],
+ "bg_bottom": [
+  40,
+  150,
+  80
+ ],
+ "lang": "hi",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-13/Vedalex_Dentolex_DadiKaSach_RealASMR.mp4",
+ "name": "d13_dentolex"
+}
