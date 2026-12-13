@@ -5,6 +5,7 @@ config: {name, clips:[paths], vo, product_png, captions:[one per clip], title, s
          optional: bg_top, bg_bottom, trims, stretches, target (30.0), crf (19), cta, website, lang}
 The voiceover is fitted to the video so both are the same length (VO must be within -8%/+12%).
 A clip may be the product PNG itself: it becomes a no-AI animated product shot (slow push-in).
+A clip may also be a 9:16 .jpg still (cheap AI image): it is animated with the same slow push-in.
 `make_short.py --frame product.png frame.jpg` writes the product-only start frame for Kling.
 Relative paths in the config are resolved against the config file's folder.
 Env: VEDALEX_FONTS (default ../fonts), VEDALEX_WORK (default /tmp/vedalex/work).
@@ -166,6 +167,10 @@ def main():
         if clip.lower().endswith(".png"):  # product-only clip from the real PNG, no credits
             still = os.path.join(wd, f"still{i}.jpg")
             product_frame(clip, still, tuple(cfg.get("bg_top", [250, 240, 220])), tuple(cfg.get("bg_bottom", [196, 150, 90])))
+            clip = os.path.join(wd, f"anim{i}.mp4")
+            animate_still(still, trims[i], clip, cfg.get("crf", 19))
+        elif clip.lower().endswith((".jpg", ".jpeg")):  # 9:16 AI still (e.g. z_image), slow push-in, no video credits
+            still = clip
             clip = os.path.join(wd, f"anim{i}.mp4")
             animate_still(still, trims[i], clip, cfg.get("crf", 19))
         fade = "fade=t=in:st=0:d=0.3," if i == 0 else ""

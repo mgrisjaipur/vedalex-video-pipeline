@@ -1,0 +1,47 @@
+{
+ "trims": [
+  6,
+  6,
+  6,
+  5
+ ],
+ "stretches": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart",
+ "clips": [
+  "/tmp/d12/dl/bil_a.jpg",
+  "/tmp/d12/dl/bil_b.jpg",
+  "/tmp/d12/dl/bil_c.jpg",
+  "/tmp/d12/png/bilva.png"
+ ],
+ "vo": "/tmp/d12/dl/bil_vo.mp3",
+ "product_png": "/tmp/d12/png/bilva.png",
+ "captions": [
+  "An old story for modern ears",
+  "Headphones all day?",
+  "2-3 drops, as directed",
+  ""
+ ],
+ "title": "Bilva Thailam Ear Drops",
+ "subtitle": "Ayurvedic care for ear wellness",
+ "bg_top": [
+  238,
+  250,
+  248
+ ],
+ "bg_bottom": [
+  96,
+  190,
+  180
+ ],
+ "lang": "en",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-12/Vedalex_BilvaThailamEarDrops_PuraniKahani_Miniature.mp4",
+ "name": "d12_bilva"
+}

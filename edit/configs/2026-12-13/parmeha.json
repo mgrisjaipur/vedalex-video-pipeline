@@ -1,0 +1,43 @@
+{
+ "trims": [
+  8,
+  8,
+  6
+ ],
+ "stretches": [
+  1,
+  1,
+  1
+ ],
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart",
+ "clips": [
+  "/tmp/d13/dl/par_a.jpg",
+  "/tmp/d13/dl/par_b.jpg",
+  "/tmp/d13/png/parmeha.png"
+ ],
+ "vo": "/tmp/d13/dl/par_vo.mp3",
+ "product_png": "/tmp/d13/png/parmeha.png",
+ "captions": [
+  "Dadi's tip for sugar patients",
+  "Tired, burning feet at night?",
+  "Gentle sole massage, daily"
+ ],
+ "title": "Parmeha Mihir Thailam",
+ "subtitle": "Ayurvedic foot & palm massage oil",
+ "bg_top": [
+  246,
+  238,
+  250
+ ],
+ "bg_bottom": [
+  110,
+  50,
+  120
+ ],
+ "lang": "hinglish",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-13/Vedalex_ParmehaMihirThailam_DadiNuskhe3D.mp4",
+ "name": "d13_parmeha"
+}

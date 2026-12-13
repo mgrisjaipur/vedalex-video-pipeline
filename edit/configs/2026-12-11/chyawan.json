@@ -1,0 +1,37 @@
+{
+ "clips": [
+  "/tmp/d11/dl/chyawan_c1.mp4",
+  "/mnt/project-files/vedalex-cloud-run/clips/s2_immunity.mp4",
+  "/tmp/d11/dl/chyawan_c2.mp4",
+  "/tmp/d11/png/chyawan.png"
+ ],
+ "vo": "/tmp/d11/dl/chyawan_vo.mp3",
+ "product_png": "/tmp/d11/png/chyawan.png",
+ "captions": [
+  "Sneezing all winter?",
+  "Amla • Ashwagandha • Shatavari",
+  "1 spoon daily with warm milk",
+  ""
+ ],
+ "title": "Chyawanprasham",
+ "subtitle": "Ayurvedic immunity & energy support",
+ "trims": [
+  5,
+  5,
+  5,
+  6
+ ],
+ "stretches": [
+  1.1,
+  1.0,
+  1.1,
+  1.0
+ ],
+ "lang": "hinglish",
+ "out": "/mnt/project-files/vedalex-shorts/2026-12-11/Vedalex_Chyawanprasham_RealLife.mp4",
+ "name": "d11_chyawan",
+ "target": 30.0,
+ "crf": 23,
+ "website": "risjaipur.in",
+ "cta": "Order Now on Flipkart"
+}
